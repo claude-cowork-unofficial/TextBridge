@@ -16,3 +16,7 @@ Read and send your phone's texts (SMS, MMS, and RCS replies) from your Windows P
 
 ## RCS limits
 Android gives no app access to RCS chats, so TextBridge copies new RCS messages from Google Messages alerts and replies through the alert's reply button. Older RCS history and RCS sent from the phone itself do not show.
+
+## License
+
+Free for personal use. You may install and run it, but not copy, change, share or sell it. See [LICENSE](LICENSE).
